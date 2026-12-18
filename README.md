@@ -60,9 +60,7 @@ The current tests include numerical reversals, negation reversals, used versus u
 
 Known failure modes remain: numeric extraction does not normalize units or reliably associate each value with its semantic role; a sentence with multiple numbers could produce an incorrect conflict. Negation and condition rules are word-based, so complex scope such as "not only" or conditions in separate clauses can confuse them. The conjunction splitter recognizes common subjects rather than performing grammatical parsing; unseen sentence shapes may remain combined or split incorrectly. These are disclosed limits rather than solved general language understanding.
 
-## Interview preparation
 
-Be ready to explain why lexical overlap is only evidence retrieval, why absence of evidence maps to UNCERTAIN, and why the confidence value is not a probability. A useful next step would be a labeled evaluation set with per-verdict precision and recall before changing thresholds or adding an NLI model.
 
 ## Example report
 
