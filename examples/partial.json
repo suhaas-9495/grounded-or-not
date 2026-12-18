@@ -1,0 +1,5 @@
+{
+  "reference": "Premium members receive free standard shipping. Orders are dispatched within 2 business days.",
+  "answer": "Premium members receive free standard shipping, and all customers receive free express shipping.",
+  "expected": ["SUPPORTED", "UNCERTAIN"]
+}

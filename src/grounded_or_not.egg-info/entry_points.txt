@@ -1,0 +1,2 @@
+[console_scripts]
+grounded-or-not = grounded_or_not.cli:main

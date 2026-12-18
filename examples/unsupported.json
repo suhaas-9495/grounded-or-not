@@ -1,0 +1,5 @@
+{
+  "reference": "Refunds are processed within 5 business days after approval.",
+  "answer": "Refunds are processed within 15 business days after approval.",
+  "expected": ["UNSUPPORTED"]
+}

@@ -1,0 +1,5 @@
+{
+  "reference": "Customers can return unused products within 30 days of purchase. Products must be in their original packaging.",
+  "answer": "Customers can return unused products within 30 days, provided they are in their original packaging.",
+  "expected": ["SUPPORTED"]
+}

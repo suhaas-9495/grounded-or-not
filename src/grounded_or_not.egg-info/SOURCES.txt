@@ -1,0 +1,16 @@
+README.md
+pyproject.toml
+src/grounded_or_not/__init__.py
+src/grounded_or_not/checker.py
+src/grounded_or_not/claim_extractor.py
+src/grounded_or_not/cli.py
+src/grounded_or_not/contradiction_detector.py
+src/grounded_or_not/evidence_matcher.py
+src/grounded_or_not/models.py
+src/grounded_or_not.egg-info/PKG-INFO
+src/grounded_or_not.egg-info/SOURCES.txt
+src/grounded_or_not.egg-info/dependency_links.txt
+src/grounded_or_not.egg-info/entry_points.txt
+src/grounded_or_not.egg-info/top_level.txt
+tests/test_checker.py
+tests/test_contradictions.py
